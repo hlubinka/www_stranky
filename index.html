@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>doc. RNDr. Daniel Hlubinka, Ph.D. – MFF UK</title>
+<style>
+  :root {
+    --bg: #f6f7fb;
+    --panel: #ffffff;
+    --ink: #1f2430;
+    --muted: #6b7280;
+    --accent: #1d4ed8;
+    --accent-soft: #e8eefc;
+    --line: #e5e7eb;
+    --radius: 14px;
+    font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.6;
+  }
+  header.topbar {
+    background: var(--panel);
+    border-bottom: 1px solid var(--line);
+    padding: 14px 24px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 24px;
+    align-items: baseline;
+    position: sticky;
+    top: 0;
+    z-index: 5;
+  }
+  header.topbar .brand { font-weight: 700; font-size: 1.05rem; }
+  header.topbar nav { display: flex; gap: 4px; flex-wrap: wrap; margin-left: auto; }
+  header.topbar nav a {
+    text-decoration: none;
+    color: var(--muted);
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-size: 0.95rem;
+  }
+  header.topbar nav a.active { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+  .layout {
+    max-width: 1100px;
+    margin: 24px auto;
+    padding: 0 16px;
+    display: grid;
+    grid-template-columns: minmax(0, 2.2fr) minmax(260px, 1fr);
+    gap: 24px;
+    align-items: start;
+  }
+  main.card, aside.sidebar {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 28px 30px;
+  }
+  h1 { font-size: 1.7rem; margin: 0 0 6px; }
+  .lead { color: var(--muted); margin-top: 0; }
+  h2 { font-size: 1.15rem; margin-top: 28px; border-left: 4px solid var(--accent); padding-left: 10px; }
+  a { color: var(--accent); }
+  ul { padding-left: 22px; }
+  .sidebar h3 { font-size: 0.8rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: 22px 0 6px; }
+  .sidebar h3:first-child { margin-top: 0; }
+  .sidebar ul { list-style: none; padding: 0; margin: 0; font-size: 0.95rem; }
+  .sidebar li { margin: 4px 0; }
+  .chip {
+    display: inline-block; background: var(--accent-soft); color: var(--accent);
+    border-radius: 999px; padding: 2px 10px; font-size: .8rem; margin: 2px 4px 2px 0;
+  }
+  table { border-collapse: collapse; width: 100%; margin: 8px 0; font-size: .95rem; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 600; }
+  .blog-post { border-top: 1px solid var(--line); padding: 18px 0; }
+  .blog-post:first-of-type { border-top: none; padding-top: 4px; }
+  .blog-meta { color: var(--muted); font-size: .85rem; }
+  footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 24px 0 36px; }
+  @media (max-width: 820px) {
+    .layout { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">Daniel Hlubinka</div>
+  <nav id="nav"></nav>
+</header>
+
+<div class="layout">
+  <!-- ======= HLAVNÍ ČÁST STRÁNEK: každá stránka je jeden <section data-page="..."> ======= -->
+  <main id="content">
+
+    <section data-page="uvod">
+      <h1>doc. RNDr. Daniel Hlubinka, Ph.D.</h1>
+      <p class="lead">Katedra pravděpodobnosti a matematické statistiky, MFF UK v Praze</p>
+      <p>Zabývám se teoretickou statistikou, zejména mnohorozměrnou a funkcionální analýzou dat, hloubkou dat a optimálním transportem měr. Na těchto stránkách najdete přehled výuky, výzkumu a vedených studentských prací.</p>
+
+      <h2>Aktuálně</h2>
+      <p>V letním semestru vyučuji <strong>NMFM332 – Statistika pro finanční matematiky 2</strong> a <strong>NMSA262 – Proseminář z pravděpodobnosti a matematické statistiky</strong>. Konzultace domluvte e-mailem.</p>
+      <p>Do SISu jsem vypsal nová témata bakalářských a diplomových prací, klidně přijďte s vlastním nápadem.</p>
+    </section>
+
+    <section data-page="vyuka">
+      <h1>Výuka</h1>
+      <p class="lead">Předměty v aktuálním akademickém roce a materiály k nim.</p>
+      <table>
+        <tr><th>Kód</th><th>Předmět</th><th>Poznámky</th></tr>
+        <tr><td>NMFM332</td><td>Statistika pro finanční matematiky 2</td><td>letní semestr</td></tr>
+        <tr><td>NMSA262</td><td>Proseminář z pravděpodobnosti a matematické statistiky</td><td>celoroční</td></tr>
+      </table>
+      <h2>Konzultace</h2>
+      <p>Konzultace domluvte e-mailem, případně se podívejte na <a href="#">rozvrh</a> a přijďte.</p>
+    </section>
+
+    <section data-page="vyzkum">
+      <h1>Výzkum</h1>
+      <p class="lead">Oblasti zájmu a publikace.</p>
+      <div>
+        <span class="chip">teoretické základy</span><span class="chip">mnohorozměrná analýza</span><span class="chip">funkcionální data</span><span class="chip">procesy</span><span class="chip">neparametrická statistika</span><span class="chip">asymptotika</span><span class="chip">data depth</span><span class="chip">optimální transport měr</span>
+      </div>
+      <h2>Publikace</h2>
+      <p>Kompletní seznam publikací najdete na <a href="https://scholar.google.com">Google Scholar</a>.</p>
+    </section>
+
+    <section data-page="prace">
+      <h1>Vedené studentské práce</h1>
+      <p class="lead">Za dobu působení jsem vedl přes 30 bakalářských a více než 20 diplomových prací, aktuálně pátou doktorskou.</p>
+      <h2>Čím se řídit při výběru tématu</h2>
+      <p>Všechno, co se alespoň trochu dotýká mnohorozměrných či funkcionálních náhodných veličin. Aktuální vypsaná témata najdete v <a href="https://sis.utff.cuni.cz">SISu</a>, klidně ale přijďte s vlastním nápadem, co by se dalo zkusit.</p>
+      <h2>Historie</h2>
+      <ul>
+        <li>Přes 30 bakalářských prací</li>
+        <li>Více než 20 diplomových prací</li>
+        <li>Pátý doktorand v současnosti (dva bývalí doktorandi jsou dnes docenty)</li>
+      </ul>
+    </section>
+
+    <section data-page="blog">
+      <h1>Blog</h1>
+      <p class="lead">Občasné postřehy ze statistiky, výuky i života na fakultě.</p>
+
+      <article class="blog-post">
+        <div class="blog-meta">22. prosince 2026</div>
+        <h2 style="margin-top:4px">Proč jsem si založil tyhle stránky</h2>
+        <p>Sem bude patřit první text blogu. Stačí zkopírovat tento blok <code>&lt;article class="blog-post"&gt;…&lt;/article&gt;</code> a napsat nový příspěvek.</p>
+      </article>
+    </section>
+
+  </main>
+
+  <!-- ======= PRAVÝ PANEL (stejný všude): edituje se jen tady, v bloku <aside> ======= -->
+  <aside class="sidebar" id="sidebar">
+    <h3>Pracoviště</h3>
+    <ul>
+      <li>Katedra pravděpodobnosti a matematické statistiky</li>
+      <li>Matematicko-fyzikální fakulta UK</li>
+      <li>Sokolovská 83, 186 00 Praha 8</li>
+    </ul>
+
+    <h3>Kontakt</h3>
+    <ul>
+      <li><a href="mailto:daniel.hlubinka@matfyz.cuni.cz">daniel.hlubinka@matfyz.cuni.cz</a></li>
+      <li>(+420) 221 913 273</li>
+    </ul>
+
+    <h3>Profil</h3>
+    <ul>
+      <li><a href="#">CV (pdf)</a></li>
+      <li>ORCID <a href="https://orcid.org/0000-0003-4016-3632">0000-0003-4016-3632</a></li>
+      <li><a href="https://scholar.google.com">Google Scholar</a></li>
+    </ul>
+
+    <h3>Výuka</h3>
+    <ul>
+      <li>NMFM332 – Statistika pro finanční matematiky 2</li>
+      <li>NMSA262 – Proseminář z pravděpodobnosti a matematické statistiky</li>
+    </ul>
+  </aside>
+</div>
+
+<footer>Sokolovská 83, 186 00 Praha 8 · MFF UK</footer>
+
+<script>
+  // Stránky: název v menu => id sekce <section data-page="...">
+  const PAGES = [
+    ["Úvod", "uvod"],
+    ["Výuka", "vyuka"],
+    ["Výzkum", "vyzkum"],
+    ["Studentské práce", "prace"],
+    ["Blog", "blog"],
+  ];
+
+  const nav = document.getElementById("nav");
+  const sections = document.querySelectorAll("#content > section");
+
+  function render() {
+    // #uvod, #vyuka, ... – pokud hash neodpovídá, zobrazí se Úvod
+    const current = (location.hash || "#uvod").slice(1);
+    let found = false;
+    sections.forEach(s => {
+      const show = s.dataset.page === current;
+      s.style.display = show ? "" : "none";
+      if (show) found = true;
+    });
+    if (!found) { sections.forEach(s => s.style.display = s.dataset.page === "uvod" ? "" : "none"); }
+    nav.innerHTML = PAGES.map(([label, id]) =>
+      `<a href="#${id}" class="${(found ? id === current : id === "uvod") ? "active" : ""}">${label}</a>`
+    ).join("");
+  }
+
+  window.addEventListener("hashchange", render);
+  render();
+</script>
+
+</body>
+</html>
